@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T02:53:55Z",
+  "timestamp": "2026-11-29T11:40:44Z",
   "date": "2026-11-29",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -213
   },
   "costs": {
-    "openAi30d": 3047.893,
+    "openAi30d": 3017.817,
     "otherServices30d": 442.60,
-    "totalMonthly": 3490.493,
-    "projectedTillApril": -24782.500,
+    "totalMonthly": 3460.417,
+    "projectedTillApril": -24568.960,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 352649720,
+    "totalTokens30d": 364140189,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 68371029,
+    "promptTokens30d": 89082642,
     "completionTokens30d": 0,
-    "promptTokens7d": 45185471,
-    "promptTokens1d": 25920280,
-    "estimatedCost30d": 205.113,
+    "promptTokens7d": 65686703,
+    "promptTokens1d": 46631869,
+    "estimatedCost30d": 267.247,
     "deployments": [
       {
         "model": "o4-mini",
@@ -90,11 +90,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 284278691,
+    "promptTokens30d": 275057547,
     "completionTokens30d": 0,
     "promptTokens7d": 3843321,
     "promptTokens1d": 0,
-    "estimatedCost30d": 2842.78,
+    "estimatedCost30d": 2750.57,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -269,8 +269,8 @@
   },
   {
     "date": "2026-11-29",
-    "tokens": 24523863,
-    "cost": 245.23
+    "tokens": 45301985,
+    "cost": 453.01
   }
 ],
   "alerts": {
