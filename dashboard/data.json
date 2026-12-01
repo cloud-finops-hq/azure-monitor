@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T04:32:40Z",
+  "timestamp": "2026-12-01T23:34:56Z",
   "date": "2026-12-01",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -215
   },
   "costs": {
-    "openAi30d": 2789.854,
+    "openAi30d": 1926.163,
     "otherServices30d": 442.60,
-    "totalMonthly": 3232.454,
-    "projectedTillApril": -23144.370,
+    "totalMonthly": 2368.763,
+    "projectedTillApril": -16960.343,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 353807764,
+    "totalTokens30d": 267548101,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 106888060,
+    "promptTokens30d": 107044474,
     "completionTokens30d": 0,
-    "promptTokens7d": 83478819,
-    "promptTokens1d": 11235943,
-    "estimatedCost30d": 320.664,
+    "promptTokens7d": 83634802,
+    "promptTokens1d": 2083788,
+    "estimatedCost30d": 321.133,
     "deployments": [
       {
         "model": "o4-mini",
@@ -90,11 +90,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 246919704,
+    "promptTokens30d": 160503627,
     "completionTokens30d": 0,
-    "promptTokens7d": 24910441,
-    "promptTokens1d": 5903991,
-    "estimatedCost30d": 2469.19,
+    "promptTokens7d": 25230401,
+    "promptTokens1d": 331016,
+    "estimatedCost30d": 1605.03,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -181,7 +181,7 @@
   },
   {
     "type": "Microsoft.Compute/disks",
-    "count": 38
+    "count": 37
   },
   {
     "type": "Microsoft.Insights/metricalerts",
@@ -269,8 +269,8 @@
   },
   {
     "date": "2026-12-01",
-    "tokens": 1829467,
-    "cost": 18.29
+    "tokens": 2433744,
+    "cost": 24.33
   }
 ],
   "alerts": {
