@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-02T20:52:15Z",
-  "date": "2026-12-02",
+  "timestamp": "2026-12-03T20:55:44Z",
+  "date": "2026-12-03",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
     "id": "c6be500c-48e8-4975-b2f3-7af12c9b751d",
     "type": "Microsoft Azure Sponsorship",
     "sponsorshipEnds": "2026-04-30",
-    "daysRemaining": -216
+    "daysRemaining": -217
   },
   "costs": {
-    "openAi30d": 1726.530,
+    "openAi30d": 1720.257,
     "otherServices30d": 442.60,
-    "totalMonthly": 2169.130,
-    "projectedTillApril": -15617.736,
+    "totalMonthly": 2162.857,
+    "projectedTillApril": -15637.456,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 247973800,
+    "totalTokens30d": 246127507,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 107600089,
+    "promptTokens30d": 105859244,
     "completionTokens30d": 0,
-    "promptTokens7d": 74007901,
-    "promptTokens1d": 844203,
-    "estimatedCost30d": 322.800,
+    "promptTokens7d": 66686664,
+    "promptTokens1d": 674621,
+    "estimatedCost30d": 317.577,
     "deployments": [
       {
         "model": "o4-mini",
@@ -90,11 +90,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 140373711,
+    "promptTokens30d": 140268263,
     "completionTokens30d": 0,
-    "promptTokens7d": 23525522,
-    "promptTokens1d": 427949,
-    "estimatedCost30d": 1403.73,
+    "promptTokens7d": 22167251,
+    "promptTokens1d": 446935,
+    "estimatedCost30d": 1402.68,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -181,7 +181,7 @@
   },
   {
     "type": "Microsoft.Compute/disks",
-    "count": 37
+    "count": 26
   },
   {
     "type": "Microsoft.Insights/metricalerts",
@@ -238,11 +238,6 @@
 ],
   "dailyMetrics": [
   {
-    "date": "2026-11-26",
-    "tokens": 141541,
-    "cost": 1.41
-  },
-  {
     "date": "2026-11-27",
     "tokens": 131009,
     "cost": 1.31
@@ -269,8 +264,13 @@
   },
   {
     "date": "2026-12-02",
-    "tokens": 753863,
-    "cost": 7.53
+    "tokens": 764455,
+    "cost": 7.64
+  },
+  {
+    "date": "2026-12-03",
+    "tokens": 1111063,
+    "cost": 11.11
   }
 ],
   "alerts": {
