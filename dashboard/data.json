@@ -1,40 +1,40 @@
 {
-  "timestamp": "2026-12-03T20:55:44Z",
-  "date": "2026-12-03",
+  "timestamp": "2026-12-04T10:33:40Z",
+  "date": "2026-12-04",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
     "id": "c6be500c-48e8-4975-b2f3-7af12c9b751d",
     "type": "Microsoft Azure Sponsorship",
     "sponsorshipEnds": "2026-04-30",
-    "daysRemaining": -217
+    "daysRemaining": -218
   },
   "costs": {
-    "openAi30d": 1720.257,
-    "otherServices30d": 442.60,
-    "totalMonthly": 2162.857,
-    "projectedTillApril": -15637.456,
+    "openAi30d": 1735.147,
+    "otherServices30d": 462.60,
+    "totalMonthly": 2197.747,
+    "projectedTillApril": -15955.643,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 246127507,
+    "totalTokens30d": 249856981,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
     "storageAccounts": 13,
     "postgresServers": 6,
-    "containerApps": 7
+    "containerApps": 8
   },
   "openAiUsage": [
   {
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 105859244,
+    "promptTokens30d": 109059286,
     "completionTokens30d": 0,
-    "promptTokens7d": 66686664,
-    "promptTokens1d": 674621,
-    "estimatedCost30d": 317.577,
+    "promptTokens7d": 69887684,
+    "promptTokens1d": 3875346,
+    "estimatedCost30d": 327.177,
     "deployments": [
       {
         "model": "o4-mini",
@@ -90,11 +90,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 140268263,
+    "promptTokens30d": 140797695,
     "completionTokens30d": 0,
-    "promptTokens7d": 22167251,
-    "promptTokens1d": 446935,
-    "estimatedCost30d": 1402.68,
+    "promptTokens7d": 22761858,
+    "promptTokens1d": 1032276,
+    "estimatedCost30d": 1407.97,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -238,11 +238,6 @@
 ],
   "dailyMetrics": [
   {
-    "date": "2026-11-27",
-    "tokens": 131009,
-    "cost": 1.31
-  },
-  {
     "date": "2026-11-28",
     "tokens": 1417897,
     "cost": 14.17
@@ -269,8 +264,13 @@
   },
   {
     "date": "2026-12-03",
-    "tokens": 1111063,
-    "cost": 11.11
+    "tokens": 1160956,
+    "cost": 11.60
+  },
+  {
+    "date": "2026-12-04",
+    "tokens": 3840821,
+    "cost": 38.40
   }
 ],
   "alerts": {
