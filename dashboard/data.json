@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-04T19:39:14Z",
-  "date": "2026-12-04",
+  "timestamp": "2026-12-05T02:20:51Z",
+  "date": "2026-12-05",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
     "id": "c6be500c-48e8-4975-b2f3-7af12c9b751d",
     "type": "Microsoft Azure Sponsorship",
     "sponsorshipEnds": "2026-04-30",
-    "daysRemaining": -218
+    "daysRemaining": -219
   },
   "costs": {
-    "openAi30d": 1721.693,
+    "openAi30d": 1729.244,
     "otherServices30d": 462.60,
-    "totalMonthly": 2184.293,
-    "projectedTillApril": -15857.967,
+    "totalMonthly": 2191.844,
+    "projectedTillApril": -16000.461,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 248821079,
+    "totalTokens30d": 251338090,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 109501099,
+    "promptTokens30d": 112018110,
     "completionTokens30d": 0,
-    "promptTokens7d": 70329465,
-    "promptTokens1d": 3774969,
-    "estimatedCost30d": 328.503,
+    "promptTokens7d": 72846376,
+    "promptTokens1d": 5736092,
+    "estimatedCost30d": 336.054,
     "deployments": [
       {
         "model": "o4-mini",
@@ -238,28 +238,23 @@
 ],
   "dailyMetrics": [
   {
-    "date": "2026-11-28",
-    "tokens": 1417897,
-    "cost": 14.17
-  },
-  {
     "date": "2026-11-29",
-    "tokens": 67640924,
+    "tokens": 67640929,
     "cost": 676.40
   },
   {
     "date": "2026-11-30",
-    "tokens": 15343013,
+    "tokens": 15343018,
     "cost": 153.43
   },
   {
     "date": "2026-12-01",
-    "tokens": 2435038,
+    "tokens": 2435048,
     "cost": 24.35
   },
   {
     "date": "2026-12-02",
-    "tokens": 764590,
+    "tokens": 764600,
     "cost": 7.64
   },
   {
@@ -269,8 +264,13 @@
   },
   {
     "date": "2026-12-04",
-    "tokens": 4323414,
-    "cost": 43.23
+    "tokens": 6855048,
+    "cost": 68.55
+  },
+  {
+    "date": "2026-12-05",
+    "tokens": 8387,
+    "cost": 0.08
   }
 ],
   "alerts": {
