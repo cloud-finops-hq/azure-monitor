@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T11:34:54Z",
+  "timestamp": "2026-12-06T20:06:54Z",
   "date": "2026-12-06",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -220
   },
   "costs": {
-    "openAi30d": 2020.337,
+    "openAi30d": 2099.380,
     "otherServices30d": 462.60,
-    "totalMonthly": 2482.937,
-    "projectedTillApril": -18199.928,
+    "totalMonthly": 2561.980,
+    "projectedTillApril": -18779.313,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 288003234,
+    "totalTokens30d": 302616320,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 122812493,
+    "promptTokens30d": 132396982,
     "completionTokens30d": 0,
-    "promptTokens7d": 37140629,
-    "promptTokens1d": 9959604,
-    "estimatedCost30d": 368.437,
+    "promptTokens7d": 39816895,
+    "promptTokens1d": 16679823,
+    "estimatedCost30d": 397.190,
     "deployments": [
       {
         "model": "o4-mini",
@@ -83,6 +83,10 @@
       {
         "model": "gpt-6-astra",
         "name": "gpt-6-astra"
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol"
       }
     ]
   },
@@ -90,11 +94,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 165190741,
+    "promptTokens30d": 170219338,
     "completionTokens30d": 0,
-    "promptTokens7d": 48641894,
-    "promptTokens1d": 24733006,
-    "estimatedCost30d": 1651.90,
+    "promptTokens7d": 38282115,
+    "promptTokens1d": 27690266,
+    "estimatedCost30d": 1702.19,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -269,8 +273,8 @@
   },
   {
     "date": "2026-12-06",
-    "tokens": 11946635,
-    "cost": 119.46
+    "tokens": 26107966,
+    "cost": 261.07
   }
 ],
   "alerts": {
