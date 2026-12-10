@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T03:59:16Z",
+  "timestamp": "2026-12-10T19:22:17Z",
   "date": "2026-12-10",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -224
   },
   "costs": {
-    "openAi30d": 2318.395,
+    "openAi30d": 2143.204,
     "otherServices30d": 462.60,
-    "totalMonthly": 2780.995,
-    "projectedTillApril": -20746.222,
+    "totalMonthly": 2605.804,
+    "projectedTillApril": -19439.297,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 402504082,
+    "totalTokens30d": 410041948,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 243805164,
+    "promptTokens30d": 279601645,
     "completionTokens30d": 0,
-    "promptTokens7d": 143956446,
-    "promptTokens1d": 10423661,
-    "estimatedCost30d": 731.415,
+    "promptTokens7d": 179210568,
+    "promptTokens1d": 35927529,
+    "estimatedCost30d": 838.804,
     "deployments": [
       {
         "model": "o4-mini",
@@ -94,11 +94,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 158698918,
+    "promptTokens30d": 130440303,
     "completionTokens30d": 0,
-    "promptTokens7d": 38077975,
-    "promptTokens1d": 4167018,
-    "estimatedCost30d": 1586.98,
+    "promptTokens7d": 39992162,
+    "promptTokens1d": 2361122,
+    "estimatedCost30d": 1304.40,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -263,7 +263,7 @@
   },
   {
     "date": "2026-12-08",
-    "tokens": 97707605,
+    "tokens": 97707751,
     "cost": 977.07
   },
   {
@@ -273,8 +273,8 @@
   },
   {
     "date": "2026-12-10",
-    "tokens": 30501,
-    "cost": 0.30
+    "tokens": 38283823,
+    "cost": 382.83
   }
 ],
   "alerts": {
