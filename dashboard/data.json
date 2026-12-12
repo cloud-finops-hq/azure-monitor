@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-11T10:01:35Z",
-  "date": "2026-12-11",
+  "timestamp": "2026-12-12T03:08:07Z",
+  "date": "2026-12-12",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
     "id": "c6be500c-48e8-4975-b2f3-7af12c9b751d",
     "type": "Microsoft Azure Sponsorship",
     "sponsorshipEnds": "2026-04-30",
-    "daysRemaining": -225
+    "daysRemaining": -226
   },
   "costs": {
-    "openAi30d": 2394.096,
+    "openAi30d": 2612.696,
     "otherServices30d": 462.60,
-    "totalMonthly": 2856.696,
-    "projectedTillApril": -21425.220,
+    "totalMonthly": 3075.296,
+    "projectedTillApril": -23156.978,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 493672612,
+    "totalTokens30d": 570443056,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 363232309,
+    "promptTokens30d": 441675558,
     "completionTokens30d": 0,
-    "promptTokens7d": 260187813,
-    "promptTokens1d": 119688599,
-    "estimatedCost30d": 1089.696,
+    "promptTokens7d": 335254088,
+    "promptTokens1d": 99069144,
+    "estimatedCost30d": 1325.026,
     "deployments": [
       {
         "model": "o4-mini",
@@ -87,6 +87,10 @@
       {
         "model": "gpt-6.2-sol",
         "name": "gpt-6.2-sol"
+      },
+      {
+        "model": "gpt-6.2-astra",
+        "name": "gpt-6.2-astra"
       }
     ]
   },
@@ -94,11 +98,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 130440303,
+    "promptTokens30d": 128767498,
     "completionTokens30d": 0,
-    "promptTokens7d": 39992162,
-    "promptTokens1d": 2361122,
-    "estimatedCost30d": 1304.40,
+    "promptTokens7d": 39388280,
+    "promptTokens1d": 0,
+    "estimatedCost30d": 1287.67,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -242,11 +246,6 @@
 ],
   "dailyMetrics": [
   {
-    "date": "2026-12-05",
-    "tokens": 25419160,
-    "cost": 254.19
-  },
-  {
     "date": "2026-12-06",
     "tokens": 26607374,
     "cost": 266.07
@@ -273,8 +272,13 @@
   },
   {
     "date": "2026-12-11",
-    "tokens": 60586688,
-    "cost": 605.86
+    "tokens": 125902245,
+    "cost": 1259.02
+  },
+  {
+    "date": "2026-12-12",
+    "tokens": 10305399,
+    "cost": 103.05
   }
 ],
   "alerts": {
