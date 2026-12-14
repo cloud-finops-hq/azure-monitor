@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-12-13T08:25:21Z",
-  "date": "2026-12-13",
+  "timestamp": "2026-12-14T00:40:48Z",
+  "date": "2026-12-14",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
     "id": "c6be500c-48e8-4975-b2f3-7af12c9b751d",
     "type": "Microsoft Azure Sponsorship",
     "sponsorshipEnds": "2026-04-30",
-    "daysRemaining": -227
+    "daysRemaining": -228
   },
   "costs": {
-    "openAi30d": 3035.667,
-    "otherServices30d": 462.60,
-    "totalMonthly": 3498.267,
-    "projectedTillApril": -26446.898,
+    "openAi30d": 3362.647,
+    "otherServices30d": 412.40,
+    "totalMonthly": 3775.047,
+    "projectedTillApril": -28690.357,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 703665652,
+    "totalTokens30d": 809952128,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
-    "storageAccounts": 13,
-    "postgresServers": 6,
+    "storageAccounts": 12,
+    "postgresServers": 5,
     "containerApps": 8
   },
   "openAiUsage": [
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 571569037,
+    "promptTokens30d": 676695882,
     "completionTokens30d": 0,
-    "promptTokens7d": 463459243,
-    "promptTokens1d": 137935177,
-    "estimatedCost30d": 1714.707,
+    "promptTokens7d": 557954180,
+    "promptTokens1d": 106615018,
+    "estimatedCost30d": 2030.087,
     "deployments": [
       {
         "model": "o4-mini",
@@ -98,11 +98,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 132096615,
+    "promptTokens30d": 133256246,
     "completionTokens30d": 0,
-    "promptTokens7d": 28560984,
-    "promptTokens1d": 15043465,
-    "estimatedCost30d": 1320.96,
+    "promptTokens7d": 24764167,
+    "promptTokens1d": 1231780,
+    "estimatedCost30d": 1332.56,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -185,11 +185,11 @@
   "resourcesByType": [
   {
     "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
-    "count": 38
+    "count": 29
   },
   {
     "type": "Microsoft.Compute/disks",
-    "count": 26
+    "count": 22
   },
   {
     "type": "Microsoft.Insights/metricalerts",
@@ -200,56 +200,51 @@
     "count": 17
   },
   {
-    "type": "Microsoft.Network/publicIPAddresses",
-    "count": 14
-  },
-  {
     "type": "Microsoft.KeyVault/vaults",
-    "count": 14
-  },
-  {
-    "type": "Microsoft.Storage/storageAccounts",
     "count": 13
   },
   {
-    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks",
-    "count": 11
+    "type": "Microsoft.Storage/storageAccounts",
+    "count": 12
   },
   {
-    "type": "Microsoft.Network/privateDnsZones",
-    "count": 11
-  },
-  {
-    "type": "Microsoft.Compute/virtualMachineScaleSets",
-    "count": 11
-  },
-  {
-    "type": "Microsoft.Network/virtualNetworks",
-    "count": 10
-  },
-  {
-    "type": "Microsoft.Network/networkSecurityGroups",
-    "count": 10
+    "type": "Microsoft.Network/publicIPAddresses",
+    "count": 12
   },
   {
     "type": "Microsoft.App/jobs",
     "count": 10
   },
   {
-    "type": "Microsoft.ContainerRegistry/registries",
+    "type": "Microsoft.Network/virtualNetworks",
+    "count": 9
+  },
+  {
+    "type": "Microsoft.Compute/virtualMachineScaleSets",
     "count": 9
   },
   {
     "type": "Microsoft.App/managedEnvironments/managedCertificates",
     "count": 9
+  },
+  {
+    "type": "Microsoft.OperationalInsights/workspaces",
+    "count": 8
+  },
+  {
+    "type": "Microsoft.Insights/activityLogAlerts",
+    "count": 8
+  },
+  {
+    "type": "Microsoft.ContainerRegistry/registries",
+    "count": 8
+  },
+  {
+    "type": "Microsoft.App/containerApps",
+    "count": 8
   }
 ],
   "dailyMetrics": [
-  {
-    "date": "2026-12-07",
-    "tokens": 9693408,
-    "cost": 96.93
-  },
   {
     "date": "2026-12-08",
     "tokens": 97707751,
@@ -277,8 +272,13 @@
   },
   {
     "date": "2026-12-13",
-    "tokens": 727246,
-    "cost": 7.27
+    "tokens": 98584730,
+    "cost": 985.84
+  },
+  {
+    "date": "2026-12-14",
+    "tokens": 10985646,
+    "cost": 109.85
   }
 ],
   "alerts": {
