@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T00:40:48Z",
+  "timestamp": "2026-12-14T15:23:41Z",
   "date": "2026-12-14",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -228
   },
   "costs": {
-    "openAi30d": 3362.647,
+    "openAi30d": 3816.081,
     "otherServices30d": 412.40,
-    "totalMonthly": 3775.047,
-    "projectedTillApril": -28690.357,
+    "totalMonthly": 4228.481,
+    "projectedTillApril": -32136.455,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 809952128,
+    "totalTokens30d": 960993869,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 676695882,
+    "promptTokens30d": 827693694,
     "completionTokens30d": 0,
-    "promptTokens7d": 557954180,
-    "promptTokens1d": 106615018,
-    "estimatedCost30d": 2030.087,
+    "promptTokens7d": 707303219,
+    "promptTokens1d": 238270340,
+    "estimatedCost30d": 2483.081,
     "deployments": [
       {
         "model": "o4-mini",
@@ -98,11 +98,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 133256246,
+    "promptTokens30d": 133300175,
     "completionTokens30d": 0,
-    "promptTokens7d": 24764167,
-    "promptTokens1d": 1231780,
-    "estimatedCost30d": 1332.56,
+    "promptTokens7d": 24857041,
+    "promptTokens1d": 225546,
+    "estimatedCost30d": 1333.00,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -185,7 +185,7 @@
   "resourcesByType": [
   {
     "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
-    "count": 29
+    "count": 30
   },
   {
     "type": "Microsoft.Compute/disks",
@@ -220,6 +220,10 @@
     "count": 9
   },
   {
+    "type": "Microsoft.ContainerRegistry/registries",
+    "count": 9
+  },
+  {
     "type": "Microsoft.Compute/virtualMachineScaleSets",
     "count": 9
   },
@@ -236,10 +240,6 @@
     "count": 8
   },
   {
-    "type": "Microsoft.ContainerRegistry/registries",
-    "count": 8
-  },
-  {
     "type": "Microsoft.App/containerApps",
     "count": 8
   }
@@ -252,23 +252,23 @@
   },
   {
     "date": "2026-12-09",
-    "tokens": 14590698,
+    "tokens": 14590699,
     "cost": 145.90
   },
   {
     "date": "2026-12-10",
-    "tokens": 64427281,
+    "tokens": 64427362,
     "cost": 644.27
   },
   {
     "date": "2026-12-11",
-    "tokens": 125902258,
+    "tokens": 125902245,
     "cost": 1259.02
   },
   {
     "date": "2026-12-12",
-    "tokens": 162623062,
-    "cost": 1626.23
+    "tokens": 162462757,
+    "cost": 1624.62
   },
   {
     "date": "2026-12-13",
@@ -277,8 +277,8 @@
   },
   {
     "date": "2026-12-14",
-    "tokens": 10985646,
-    "cost": 109.85
+    "tokens": 160748711,
+    "cost": 1607.48
   }
 ],
   "alerts": {
