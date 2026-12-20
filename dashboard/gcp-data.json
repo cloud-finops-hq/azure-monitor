@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19T22:55:34Z",
-  "date": "2026-12-19",
+  "timestamp": "2026-12-20T01:47:52Z",
+  "date": "2026-12-20",
   "account": "cloud-finops-bot@quantumlaunch.iam.gserviceaccount.com",
   "billing": {
     "accountId": "",
@@ -11,7 +11,7 @@
       "remaining": 225,
       "currency": "GBP",
       "expiresDate": "2026-03-28",
-      "daysRemaining": -266
+      "daysRemaining": -267
     },
     "note": "Google Cloud credits - check console for latest balance"
   },
