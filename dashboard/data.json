@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T04:47:33Z",
+  "timestamp": "2026-12-21T12:45:44Z",
   "date": "2026-12-21",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -235
   },
   "costs": {
-    "openAi30d": 6558.387,
+    "openAi30d": 6703.866,
     "otherServices30d": 281.80,
-    "totalMonthly": 6840.187,
-    "projectedTillApril": -53558.664,
+    "totalMonthly": 6985.666,
+    "projectedTillApril": -54697.764,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 1940376137,
+    "totalTokens30d": 1988698748,
     "openAiAccounts": 4,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 1835052654,
+    "promptTokens30d": 1883302199,
     "completionTokens30d": 0,
-    "promptTokens7d": 1156738068,
-    "promptTokens1d": 114967959,
-    "estimatedCost30d": 5505.157,
+    "promptTokens7d": 1142236389,
+    "promptTokens1d": 114636574,
+    "estimatedCost30d": 5649.906,
     "deployments": [
       {
         "model": "o4-mini",
@@ -102,11 +102,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 105323483,
+    "promptTokens30d": 105396549,
     "completionTokens30d": 0,
-    "promptTokens7d": 23045504,
-    "promptTokens1d": 74543,
-    "estimatedCost30d": 1053.23,
+    "promptTokens7d": 22893024,
+    "promptTokens1d": 73066,
+    "estimatedCost30d": 1053.96,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -165,18 +165,18 @@
   "resourcesByType": [
   {
     "type": "Microsoft.Compute/disks",
-    "count": 21
+    "count": 23
   },
   {
     "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
     "count": 19
   },
   {
-    "type": "Microsoft.Storage/storageAccounts",
-    "count": 9
+    "type": "Microsoft.Network/publicIPAddresses",
+    "count": 10
   },
   {
-    "type": "Microsoft.Network/publicIPAddresses",
+    "type": "Microsoft.Storage/storageAccounts",
     "count": 9
   },
   {
@@ -188,11 +188,15 @@
     "count": 9
   },
   {
+    "type": "Microsoft.Network/virtualNetworks",
+    "count": 7
+  },
+  {
     "type": "Microsoft.AlertsManagement/prometheusRuleGroups",
     "count": 7
   },
   {
-    "type": "Microsoft.Network/virtualNetworks",
+    "type": "Microsoft.Network/networkSecurityGroups",
     "count": 6
   },
   {
@@ -212,15 +216,11 @@
     "count": 5
   },
   {
-    "type": "Microsoft.Network/networkSecurityGroups",
+    "type": "Microsoft.Network/networkInterfaces",
     "count": 5
   },
   {
     "type": "Microsoft.Network/loadBalancers",
-    "count": 5
-  },
-  {
-    "type": "Microsoft.Insights/actiongroups",
     "count": 5
   }
 ],
@@ -257,8 +257,8 @@
   },
   {
     "date": "2026-12-21",
-    "tokens": 9879967,
-    "cost": 98.79
+    "tokens": 58276299,
+    "cost": 582.76
   }
 ],
   "alerts": {
