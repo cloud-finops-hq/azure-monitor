@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T13:23:48Z",
+  "timestamp": "2026-12-23T19:50:48Z",
   "date": "2026-12-23",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -237
   },
   "costs": {
-    "openAi30d": 8043.781,
+    "openAi30d": 8220.948,
     "otherServices30d": 281.80,
-    "totalMonthly": 8325.581,
-    "projectedTillApril": -65772.089,
+    "totalMonthly": 8502.748,
+    "projectedTillApril": -67171.709,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 2421840686,
+    "totalTokens30d": 2464731652,
     "openAiAccounts": 4,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 2310660385,
+    "promptTokens30d": 2346622768,
     "completionTokens30d": 0,
-    "promptTokens7d": 1097932023,
-    "promptTokens1d": 182009114,
-    "estimatedCost30d": 6931.981,
+    "promptTokens7d": 1003686847,
+    "promptTokens1d": 178750833,
+    "estimatedCost30d": 7039.868,
     "deployments": [
       {
         "model": "o4-mini",
@@ -102,11 +102,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 111180301,
+    "promptTokens30d": 118108884,
     "completionTokens30d": 0,
-    "promptTokens7d": 28820338,
-    "promptTokens1d": 3544963,
-    "estimatedCost30d": 1111.80,
+    "promptTokens7d": 34170161,
+    "promptTokens1d": 10144481,
+    "estimatedCost30d": 1181.08,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -115,6 +115,14 @@
       {
         "model": "gpt-6-astra",
         "name": "gpt-6-astra"
+      },
+      {
+        "model": "gpt-6.3-astra",
+        "name": "gpt-6.3-astra"
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol"
       }
     ]
   },
@@ -257,8 +265,8 @@
   },
   {
     "date": "2026-12-23",
-    "tokens": 117960265,
-    "cost": 1179.60
+    "tokens": 161081386,
+    "cost": 1610.81
   }
 ],
   "alerts": {
