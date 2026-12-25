@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-24T23:59:09Z",
-  "date": "2026-12-24",
+  "timestamp": "2026-12-25T05:14:51Z",
+  "date": "2026-12-25",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
     "id": "c6be500c-48e8-4975-b2f3-7af12c9b751d",
     "type": "Microsoft Azure Sponsorship",
     "sponsorshipEnds": "2026-04-30",
-    "daysRemaining": -238
+    "daysRemaining": -239
   },
   "costs": {
-    "openAi30d": 8980.912,
+    "openAi30d": 9144.613,
     "otherServices30d": 281.80,
-    "totalMonthly": 9262.712,
-    "projectedTillApril": -73453.306,
+    "totalMonthly": 9426.413,
+    "projectedTillApril": -75034.247,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 2669381590,
+    "totalTokens30d": 2726914840,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 2513607595,
+    "promptTokens30d": 2562242315,
     "completionTokens30d": 0,
-    "promptTokens7d": 1006335460,
-    "promptTokens1d": 120503854,
-    "estimatedCost30d": 7540.822,
+    "promptTokens7d": 1047396116,
+    "promptTokens1d": 114289119,
+    "estimatedCost30d": 7686.726,
     "deployments": [
       {
         "model": "o4-mini",
@@ -166,11 +166,11 @@
     "account": "ql-redteam-bench",
     "resourceGroup": "redteam-bench-rg",
     "primaryModel": "gpt-4.1",
-    "promptTokens30d": 14705181,
+    "promptTokens30d": 23603711,
     "completionTokens30d": 0,
-    "promptTokens7d": 14705181,
-    "promptTokens1d": 14705181,
-    "estimatedCost30d": 29.410,
+    "promptTokens7d": 23603711,
+    "promptTokens1d": 23603711,
+    "estimatedCost30d": 47.207,
     "deployments": [
       {
         "model": "gpt-4.1",
@@ -293,8 +293,8 @@
   },
   {
     "date": "2026-12-25",
-    "tokens": 85987,
-    "cost": 0.85
+    "tokens": 60768650,
+    "cost": 607.68
   }
 ],
   "alerts": {
