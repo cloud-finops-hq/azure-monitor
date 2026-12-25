@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T19:51:35Z",
+  "timestamp": "2026-12-24T23:59:09Z",
   "date": "2026-12-24",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -238
   },
   "costs": {
-    "openAi30d": 8919.258,
+    "openAi30d": 8980.912,
     "otherServices30d": 281.80,
-    "totalMonthly": 9201.058,
-    "projectedTillApril": -72964.389,
+    "totalMonthly": 9262.712,
+    "projectedTillApril": -73453.306,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 2649535928,
+    "totalTokens30d": 2669381590,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 2497723391,
+    "promptTokens30d": 2513607595,
     "completionTokens30d": 0,
-    "promptTokens7d": 1013801345,
-    "promptTokens1d": 151231529,
-    "estimatedCost30d": 7493.170,
+    "promptTokens7d": 1006335460,
+    "promptTokens1d": 120503854,
+    "estimatedCost30d": 7540.822,
     "deployments": [
       {
         "model": "o4-mini",
@@ -102,11 +102,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 140308048,
+    "promptTokens30d": 141068814,
     "completionTokens30d": 0,
-    "promptTokens7d": 56369325,
-    "promptTokens1d": 22199164,
-    "estimatedCost30d": 1403.08,
+    "promptTokens7d": 57130091,
+    "promptTokens1d": 22959930,
+    "estimatedCost30d": 1410.68,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -166,11 +166,11 @@
     "account": "ql-redteam-bench",
     "resourceGroup": "redteam-bench-rg",
     "primaryModel": "gpt-4.1",
-    "promptTokens30d": 11504489,
+    "promptTokens30d": 14705181,
     "completionTokens30d": 0,
-    "promptTokens7d": 11504489,
-    "promptTokens1d": 11504489,
-    "estimatedCost30d": 23.008,
+    "promptTokens7d": 14705181,
+    "promptTokens1d": 14705181,
+    "estimatedCost30d": 29.410,
     "deployments": [
       {
         "model": "gpt-4.1",
@@ -262,11 +262,6 @@
 ],
   "dailyMetrics": [
   {
-    "date": "2026-12-18",
-    "tokens": 75636897,
-    "cost": 756.36
-  },
-  {
     "date": "2026-12-19",
     "tokens": 142339966,
     "cost": 1423.39
@@ -293,8 +288,13 @@
   },
   {
     "date": "2026-12-24",
-    "tokens": 137703581,
-    "cost": 1377.03
+    "tokens": 156632486,
+    "cost": 1566.32
+  },
+  {
+    "date": "2026-12-25",
+    "tokens": 85987,
+    "cost": 0.85
   }
 ],
   "alerts": {
