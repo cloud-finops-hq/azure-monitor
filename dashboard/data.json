@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T00:46:46Z",
+  "timestamp": "2026-12-28T07:52:10Z",
   "date": "2026-12-28",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -242
   },
   "costs": {
-    "openAi30d": 11028.339,
+    "openAi30d": 11089.877,
     "otherServices30d": 282.00,
-    "totalMonthly": 11310.339,
-    "projectedTillApril": -91161.332,
+    "totalMonthly": 11371.877,
+    "projectedTillApril": -91657.328,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 3332027014,
+    "totalTokens30d": 3352539457,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 3147760236,
+    "promptTokens30d": 3168272679,
     "completionTokens30d": 0,
-    "promptTokens7d": 1342383836,
-    "promptTokens1d": 154215212,
-    "estimatedCost30d": 9443.280,
+    "promptTokens7d": 1361747753,
+    "promptTokens1d": 155863980,
+    "estimatedCost30d": 9504.818,
     "deployments": [
       {
         "model": "o4-mini",
@@ -217,7 +217,7 @@
   },
   {
     "type": "Microsoft.Insights/metricalerts",
-    "count": 9
+    "count": 10
   },
   {
     "type": "Microsoft.Compute/virtualMachineScaleSets",
@@ -236,6 +236,10 @@
     "count": 7
   },
   {
+    "type": "Microsoft.OperationalInsights/workspaces",
+    "count": 6
+  },
+  {
     "type": "Microsoft.Network/networkSecurityGroups",
     "count": 6
   },
@@ -244,19 +248,15 @@
     "count": 6
   },
   {
+    "type": "Microsoft.Insights/actiongroups",
+    "count": 6
+  },
+  {
     "type": "Microsoft.ContainerRegistry/registries",
     "count": 6
   },
   {
-    "type": "Microsoft.OperationalInsights/workspaces",
-    "count": 5
-  },
-  {
     "type": "Microsoft.Network/networkInterfaces",
-    "count": 5
-  },
-  {
-    "type": "Microsoft.Network/loadBalancers",
     "count": 5
   }
 ],
@@ -293,8 +293,8 @@
   },
   {
     "date": "2026-12-28",
-    "tokens": 8123286,
-    "cost": 81.23
+    "tokens": 25675707,
+    "cost": 256.75
   }
 ],
   "alerts": {
