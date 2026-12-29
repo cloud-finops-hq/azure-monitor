@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-28T18:45:55Z",
-  "date": "2026-12-28",
+  "timestamp": "2026-12-29T02:14:52Z",
+  "date": "2026-12-29",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
     "id": "c6be500c-48e8-4975-b2f3-7af12c9b751d",
     "type": "Microsoft Azure Sponsorship",
     "sponsorshipEnds": "2026-04-30",
-    "daysRemaining": -242
+    "daysRemaining": -243
   },
   "costs": {
-    "openAi30d": 11170.307,
+    "openAi30d": 11180.114,
     "otherServices30d": 282.00,
-    "totalMonthly": 11452.307,
-    "projectedTillApril": -92305.594,
+    "totalMonthly": 11462.114,
+    "projectedTillApril": -92843.123,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 3364303655,
+    "totalTokens30d": 3364483518,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 3173589595,
+    "promptTokens30d": 3172445095,
     "completionTokens30d": 0,
-    "promptTokens7d": 1232251388,
-    "promptTokens1d": 93016025,
-    "estimatedCost30d": 9520.768,
+    "promptTokens7d": 1161595195,
+    "promptTokens1d": 25314030,
+    "estimatedCost30d": 9517.335,
     "deployments": [
       {
         "model": "o4-mini",
@@ -102,11 +102,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 158514252,
+    "promptTokens30d": 159838615,
     "completionTokens30d": 0,
-    "promptTokens7d": 55519770,
-    "promptTokens1d": 6447282,
-    "estimatedCost30d": 1585.14,
+    "promptTokens7d": 56844133,
+    "promptTokens1d": 7771645,
+    "estimatedCost30d": 1598.38,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -262,11 +262,6 @@
 ],
   "dailyMetrics": [
   {
-    "date": "2026-12-22",
-    "tokens": 180717621,
-    "cost": 1807.17
-  },
-  {
     "date": "2026-12-23",
     "tokens": 209249466,
     "cost": 2092.49
@@ -293,8 +288,13 @@
   },
   {
     "date": "2026-12-28",
-    "tokens": 38022505,
-    "cost": 380.22
+    "tokens": 43489300,
+    "cost": 434.89
+  },
+  {
+    "date": "2026-12-29",
+    "tokens": 13726280,
+    "cost": 137.26
   }
 ],
   "alerts": {
