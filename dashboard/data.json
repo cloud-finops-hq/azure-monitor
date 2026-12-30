@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T00:15:13Z",
+  "timestamp": "2026-12-30T07:43:55Z",
   "date": "2026-12-30",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -244
   },
   "costs": {
-    "openAi30d": 11173.171,
+    "openAi30d": 11256.844,
     "otherServices30d": 282.00,
-    "totalMonthly": 11455.171,
-    "projectedTillApril": -93130.540,
+    "totalMonthly": 11538.844,
+    "projectedTillApril": -93810.801,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 3398074143,
+    "totalTokens30d": 3425965249,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 3221424096,
+    "promptTokens30d": 3249315202,
     "completionTokens30d": 0,
-    "promptTokens7d": 1077869968,
-    "promptTokens1d": 95084733,
-    "estimatedCost30d": 9664.272,
+    "promptTokens7d": 1048235800,
+    "promptTokens1d": 96101327,
+    "estimatedCost30d": 9747.945,
     "deployments": [
       {
         "model": "o4-mini",
@@ -293,8 +293,8 @@
   },
   {
     "date": "2026-12-30",
-    "tokens": 491376,
-    "cost": 4.91
+    "tokens": 28455827,
+    "cost": 284.55
   }
 ],
   "alerts": {
