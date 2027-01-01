@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:57:55Z",
+  "timestamp": "2027-01-01T16:28:43Z",
   "date": "2027-01-01",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,15 +9,15 @@
     "daysRemaining": -246
   },
   "costs": {
-    "openAi30d": 12059.524,
+    "openAi30d": 12272.779,
     "otherServices30d": 282.00,
-    "totalMonthly": 12341.524,
-    "projectedTillApril": -101200.496,
+    "totalMonthly": 12554.779,
+    "projectedTillApril": -102949.187,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 3629221130,
+    "totalTokens30d": 3699018339,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
@@ -30,11 +30,11 @@
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 3425011762,
+    "promptTokens30d": 3494256995,
     "completionTokens30d": 0,
-    "promptTokens7d": 925200099,
-    "promptTokens1d": 110850036,
-    "estimatedCost30d": 10275.035,
+    "promptTokens7d": 958800404,
+    "promptTokens1d": 151048670,
+    "estimatedCost30d": 10482.770,
     "deployments": [
       {
         "model": "o4-mini",
@@ -102,11 +102,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 172009560,
+    "promptTokens30d": 172561536,
     "completionTokens30d": 0,
-    "promptTokens7d": 56171147,
-    "promptTokens1d": 33783272,
-    "estimatedCost30d": 1720.09,
+    "promptTokens7d": 56810576,
+    "promptTokens1d": 24100333,
+    "estimatedCost30d": 1725.61,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -168,7 +168,7 @@
     "primaryModel": "gpt-4.1",
     "promptTokens30d": 32199808,
     "completionTokens30d": 0,
-    "promptTokens7d": 2464436,
+    "promptTokens7d": 0,
     "promptTokens1d": 0,
     "estimatedCost30d": 64.399,
     "deployments": [
@@ -201,18 +201,18 @@
   "resourcesByType": [
   {
     "type": "Microsoft.Compute/disks",
-    "count": 22
+    "count": 23
   },
   {
     "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
     "count": 19
   },
   {
-    "type": "Microsoft.Storage/storageAccounts",
-    "count": 10
+    "type": "Microsoft.Network/publicIPAddresses",
+    "count": 11
   },
   {
-    "type": "Microsoft.Network/publicIPAddresses",
+    "type": "Microsoft.Storage/storageAccounts",
     "count": 10
   },
   {
@@ -225,6 +225,10 @@
   },
   {
     "type": "Microsoft.Network/virtualNetworks",
+    "count": 8
+  },
+  {
+    "type": "Microsoft.Network/networkSecurityGroups",
     "count": 7
   },
   {
@@ -240,7 +244,7 @@
     "count": 6
   },
   {
-    "type": "Microsoft.Network/networkSecurityGroups",
+    "type": "Microsoft.Network/networkInterfaces",
     "count": 6
   },
   {
@@ -254,10 +258,6 @@
   {
     "type": "Microsoft.ContainerRegistry/registries",
     "count": 6
-  },
-  {
-    "type": "Microsoft.Network/networkInterfaces",
-    "count": 5
   }
 ],
   "dailyMetrics": [
@@ -293,8 +293,8 @@
   },
   {
     "date": "2027-01-01",
-    "tokens": 464516,
-    "cost": 4.64
+    "tokens": 70399690,
+    "cost": 703.99
   }
 ],
   "alerts": {
