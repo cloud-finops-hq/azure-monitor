@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T11:12:16Z",
+  "timestamp": "2027-01-02T18:00:56Z",
   "date": "2027-01-02",
   "subscription": {
     "name": "Microsoft Azure Sponsorship",
@@ -9,32 +9,32 @@
     "daysRemaining": -247
   },
   "costs": {
-    "openAi30d": 12786.026,
-    "otherServices30d": 332.20,
-    "totalMonthly": 13118.226,
-    "projectedTillApril": -107962.999,
+    "openAi30d": 12884.819,
+    "otherServices30d": 412.20,
+    "totalMonthly": 13297.019,
+    "projectedTillApril": -109434.466,
     "coveredBySponsorship": true,
     "note": "These costs are currently offset by Microsoft Azure Sponsorship until April 2026"
   },
   "summary": {
-    "totalTokens30d": 3768453370,
+    "totalTokens30d": 3800372263,
     "openAiAccounts": 5,
     "aiServicesAccounts": 1,
     "saasSubscriptions": 0,
     "storageAccounts": 11,
     "postgresServers": 5,
-    "containerApps": 4
+    "containerApps": 8
   },
   "openAiUsage": [
   {
     "account": "myazurellm",
     "resourceGroup": "azurellm",
     "primaryModel": "o4-mini",
-    "promptTokens30d": 3520129165,
+    "promptTokens30d": 3551613620,
     "completionTokens30d": 0,
-    "promptTokens7d": 974880735,
-    "promptTokens1d": 90987736,
-    "estimatedCost30d": 10560.387,
+    "promptTokens7d": 924176565,
+    "promptTokens1d": 57986910,
+    "estimatedCost30d": 10654.840,
     "deployments": [
       {
         "model": "o4-mini",
@@ -102,11 +102,11 @@
     "account": "kiran-ai-model-gateway",
     "resourceGroup": "ai-model-gateway-rg",
     "primaryModel": "gpt-5.6-terra",
-    "promptTokens30d": 216124397,
+    "promptTokens30d": 216558835,
     "completionTokens30d": 0,
-    "promptTokens7d": 96494471,
-    "promptTokens1d": 44232092,
-    "estimatedCost30d": 2161.24,
+    "promptTokens7d": 97131022,
+    "promptTokens1d": 43901056,
+    "estimatedCost30d": 2165.58,
     "deployments": [
       {
         "model": "gpt-5.6-terra",
@@ -232,6 +232,10 @@
     "count": 9
   },
   {
+    "type": "Microsoft.App/containerApps",
+    "count": 8
+  },
+  {
     "type": "Microsoft.OperationalInsights/workspaces",
     "count": 7
   },
@@ -254,22 +258,18 @@
   {
     "type": "Microsoft.AlertsManagement/prometheusRuleGroups",
     "count": 7
-  },
-  {
-    "type": "Microsoft.Network/networkInterfaces",
-    "count": 6
   }
 ],
   "dailyMetrics": [
   {
     "date": "2026-12-27",
-    "tokens": 170998336,
-    "cost": 1709.98
+    "tokens": 170972334,
+    "cost": 1709.72
   },
   {
     "date": "2026-12-28",
-    "tokens": 43489300,
-    "cost": 434.89
+    "tokens": 42988002,
+    "cost": 429.88
   },
   {
     "date": "2026-12-29",
@@ -293,8 +293,8 @@
   },
   {
     "date": "2027-01-02",
-    "tokens": 5787367,
-    "cost": 57.87
+    "tokens": 38511222,
+    "cost": 385.11
   }
 ],
   "alerts": {
